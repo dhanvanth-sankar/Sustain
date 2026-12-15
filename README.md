@@ -7,7 +7,7 @@ I wrote roughly half of this Swift/SwiftUI codebase by hand and directed AI-assi
 ## What it does
 
 - Dose logging with injection-site rotation tracking, on a configurable schedule
-- Weight and protein intake tracking, including an AI photo-to-protein estimate (a photo of a meal is sent through a Supabase Edge Function proxy to Claude, never a key shipped in the client)
+- Weight and protein intake tracking, including an AI photo-to-protein estimate. The meal photo goes through a Supabase Edge Function proxy to Claude, never a key shipped in the client
 - Side-effect logging with a shareable summary a user can bring to a prescriber
 - Apple Watch companion app and Lock Screen / Dynamic Island Live Activities for dose reminders
 - HealthKit sync (weight, protein) in both directions
