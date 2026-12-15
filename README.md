@@ -2,7 +2,7 @@
 
 A native iOS app for people on GLP-1 medications (Ozempic, Wegovy, Zepbound, Mounjaro, and others), built around a muscle-preservation angle rather than generic weight tracking. [Live on the App Store](https://apps.apple.com/us/app/sustain-glp-1-companion/id6793802192).
 
-I wrote roughly half of this Swift/SwiftUI codebase by hand and directed AI-assisted development on the rest, most notably the AI photo-to-protein-estimate feature.
+I wrote roughly half of this Swift/SwiftUI codebase by hand and directed AI-assisted development on the rest, including the AI photo-to-protein-estimate feature.
 
 ## What it does
 
@@ -35,7 +35,7 @@ supabase/functions/      Edge Functions: the Claude API proxy, account deletion,
 
 ## Running it
 
-This repo has the app's source but not the generated Xcode project or any real credentials.
+This repo has the app's source but not the generated Xcode project or any credentials.
 
 ```bash
 brew install xcodegen
@@ -45,7 +45,7 @@ cp Sustain/Secrets.xcconfig.example Sustain/Secrets.xcconfig
 open Sustain.xcodeproj
 ```
 
-Without a Secrets.xcconfig filled in, the app builds and runs, but the AI photo-estimate, cloud sync, and billing features no-op gracefully rather than crash.
+Without a Secrets.xcconfig filled in, the app builds and runs, but the AI photo-estimate, cloud sync, and billing features no-op instead of crashing.
 
 ## License
 
