@@ -1,4 +1,4 @@
-# Sustain — GLP-1 Companion
+# Sustain: GLP-1 Companion
 
 A native iOS app for people on GLP-1 medications (Ozempic, Wegovy, Zepbound, Mounjaro, and others), built around a muscle-preservation angle rather than generic weight tracking. [Live on the App Store](https://apps.apple.com/us/app/sustain-glp-1-companion/id6793802192).
 
@@ -41,7 +41,7 @@ This repo has the app's source but not the generated Xcode project or any real c
 brew install xcodegen
 xcodegen generate
 cp Sustain/Secrets.xcconfig.example Sustain/Secrets.xcconfig
-# fill in Secrets.xcconfig with your own Supabase/RevenueCat/TelemetryDeck project values
+# fill in Secrets.xcconfig with Supabase/RevenueCat/TelemetryDeck project values
 open Sustain.xcodeproj
 ```
 
